@@ -1,0 +1,5 @@
+name: Restrict an option to a set of choices
+module: src/flagstem/parser.py
+base: 79a2630
+steps:
+  - run: python check.py value-choices
